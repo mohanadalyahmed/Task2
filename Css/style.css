@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.w-30{
+    width: 50%;
+}
+
+
+.container{
+    display: flex;
+    height: 120vh;
+    
+    font-family: Arial, sans-serif;
+    
+
+}
+
+.left{ 
+    background-color: #ffc297;
+    width: 100px;
+}
+.logo{
+    text-align: center;
+    margin: 10% 0;
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+
+}
+.menu a{
+    padding: 5% 0;
+    margin: 15% 0;
+}
+
+.settings{
+    text-align: center;
+    margin: 100% 0;
+}
+
+.settings img{
+    background-image: url("bg.png");
+    background-size: cover;
+    
+}
+
+.middle{
+    width: 200px;
+}
+.header a img{
+    margin-left: 10%;
+    margin-top: 10%;
+    padding-right:7%;
+    width: 11%;
+
+}
+.header a{
+    text-decoration: none;
+    color: black;
+
+}
+
+.inner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inner a{
+    padding: 5% 0;
+    margin: 15% 0;
+    text-decoration: none;
+    color: black;
+    
+}
+.inner a img{
+    width: 20%;
+    padding-right: 10%;
+    
+}
+.right {
+    flex: 1;
+    padding: 40px 60px;
+    background: #fff;
+}
+
+.right-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.right-header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.profile-photo {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-form {
+    width: 720px;
+}
+.row {
+    display: flex;
+    gap: 24px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.field input,
+.field select {
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.cancel {
+    border: 1px solid #ff6a00;
+    background: transparent;
+    color: #ff6a00;
+    padding: 10px 24px;
+    border-radius: 6px;
+}
+
+.save {
+    background: #ff6a00;
+    border: none;
+    color: #fff;
+    padding: 10px 32px;
+    border-radius: 6px;
+}
